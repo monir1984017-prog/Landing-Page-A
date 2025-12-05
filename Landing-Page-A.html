@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure App Verification</title>
+
+<style>
+    body{
+        margin:0;
+        background:#0d1117; /* Dark Pro */
+        font-family:Arial, sans-serif;
+        color:#e6e6e6;
+    }
+
+    .container{
+        max-width:420px;
+        margin:0 auto;
+        padding:20px;
+        text-align:center;
+        margin-top:70px;
+    }
+
+    .card{
+        background:#161b22;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 0 12px rgba(0,0,0,0.4);
+        border:1px solid #21262d;
+    }
+
+    h1{
+        font-size:22px;
+        margin-bottom:15px;
+        font-weight:600;
+    }
+
+    p{
+        font-size:15px;
+        line-height:1.5;
+        margin-bottom:20px;
+        color:#c9d1d9;
+    }
+
+    .loader{
+        width:70px;
+        height:70px;
+        border:7px solid #30363d;
+        border-top-color:#2ea043;
+        border-radius:50%;
+        margin:20px auto;
+        animation:spin 1s linear infinite;
+    }
+
+    @keyframes spin{
+        to { transform:rotate(360deg); }
+    }
+
+    .btn{
+        display:inline-block;
+        width:100%;
+        padding:14px;
+        background:#238636;
+        color:white;
+        border-radius:6px;
+        font-size:18px;
+        text-decoration:none;
+        margin-top:10px;
+        font-weight:bold;
+        transition:0.2s ease-in-out;
+    }
+
+    .btn:hover{
+        background:#2ea043;
+    }
+
+    .footer{
+        margin-top:40px;
+        text-align:center;
+        font-size:13px;
+        color:#8b949e;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Verifying App Download</h1>
+        <p>Your secure download is being prepared.  
+        Please wait while we verify your device and region.</p>
+
+        <div class="loader"></div>
+
+        <p>If you are not redirected automatically, click the button below:</p>
+
+        <a class="btn" href="https://www.lnkmeup.com/view.php?id=5542662&pub=3315800">
+            Continue to Download
+        </a>
+    </div>
+
+    <div class="footer">
+        Secure Verification • Anti-Bot Protected
+    </div>
+</div>
+
+<script>
+    // Auto-Redirect
+    setTimeout(function(){
+        window.location.href = "https://www.lnkmeup.com/view.php?id=5542662&pub=3315800";
+    }, 3500); // 3.5 seconds
+</script>
+
+</body>
+</html>
